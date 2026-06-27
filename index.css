@@ -308,20 +308,6 @@ button, input, select, textarea {
   transform: rotate(-10deg) scale(1.05);
 }
 
-/* Header state-toggled logos */
-.header .logo-dark-img {
-  display: block;
-}
-.header .logo-light-img {
-  display: none;
-}
-
-.header.scrolled .logo-dark-img {
-  display: none;
-}
-.header.scrolled .logo-light-img {
-  display: block;
-}
 
 /* Footer logo sizing override */
 .footer-logo-area .logo-img-crop {
@@ -405,7 +391,7 @@ button, input, select, textarea {
   background-image: radial-gradient(circle at 10% 20%, rgba(17, 102, 229, 0.12) 0%, transparent 40%),
                     radial-gradient(circle at 90% 80%, rgba(225, 27, 34, 0.08) 0%, transparent 40%);
   color: var(--white);
-  padding: 160px 0 120px;
+  padding: 125px 0 70px;
   overflow: hidden;
 }
 
@@ -450,14 +436,14 @@ button, input, select, textarea {
 .hero-description {
   font-size: 1.2rem;
   color: #A5B5C9;
-  margin-bottom: 40px;
+  margin-bottom: 24px;
   max-width: 580px;
 }
 
 .hero-ctas {
   display: flex;
   gap: 16px;
-  margin-bottom: 48px;
+  margin-bottom: 30px;
 }
 
 .hero-stats {
@@ -533,21 +519,21 @@ button, input, select, textarea {
 
 .card-main {
   width: 290px;
-  top: 20px;
+  top: 0;
   left: 20px;
   border-left: 4px solid var(--accent-blue);
 }
 
 .card-secondary {
   width: 240px;
-  bottom: 120px;
+  bottom: 170px;
   right: 20px;
   border-left: 4px solid var(--accent-red);
 }
 
 .card-micro {
   width: 170px;
-  top: 130px;
+  top: 95px;
   right: 50px;
   background: rgba(255, 255, 255, 0.9);
   color: var(--primary-blue);
